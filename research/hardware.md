@@ -17,7 +17,7 @@ Reference: [EPDiy supported displays](https://github.com/vroland/epdiy). Snapsho
 | ED060KC1 / ED060KD1 | 6 in, ~300 PPI | “Should work”, not tested |
 | ED068KC1 | 6.8 in, 1236 × 1648 | Not listed |
 | ED070KC4 / ED070KH4 | 7 in, 1264 × 1680 | Not listed |
-| ED078KC1 | 7.8 in, 1404 × 1872 | Tested on V7; outside initial size range |
+| ED078KC1 | 7.8 in, 1404 × 1872 | Tested; outside initial size range |
 
 Not listed does not mean incompatible, but may require adapting drivers, waveforms and panel timing. Compare tested lower-PPI options, other controllers and repurposing instead of assuming a 7 inch EPDiy build.
 

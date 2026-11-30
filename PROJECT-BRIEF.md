@@ -14,7 +14,7 @@ We want to explore a reader we actually carry and enjoy. The project is as much 
 | Custom graphic-novel-first software | Full-page manga, landscape half-page and guided/panel views for Western comics |
 | Open design, repairability | Document build and make parts accessible |
 
-Exploratory body envelope: roughly 105–130 mm wide, 145–170 mm tall, 8–12 mm thick, under 200 g. These are not constraints on the collaborator; panel outline, grip, frontlight stack, battery and protection determine feasible dimensions. Color is a possible later direction.
+Exploratory body envelope: roughly 105–130 mm wide, 145–170 mm tall, 8–12 mm thick, under 200 g. These are open to joint exploration; panel outline, grip, frontlight stack, battery and protection determine feasible dimensions. Color is a possible later direction.
 
 ## Main tension: reading vs portability
 A representative 168 × 259 mm Western comic page fits at ~47% (6 inch) or 55% (7 inch) of print scale; 8 pt lettering becomes ~3.8 or 4.4 pt. Manga is closer to 70–82%. Test alternative modes in discovery, before hardware selection. [Reading scale experiment](research/reading-scale.md).
