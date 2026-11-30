@@ -1,43 +1,34 @@
-# Folio E-Reader
+# Folio
 
-**A pocketable, open-source E Ink reader for comics, manga and graphic novels.**
+**An experiment in portable digital reading.**
 
-Folio is an exploratory hardware and software project inspired by the minimalist XTEINK reader family. We want a device small enough to carry regularly, with a larger reading surface than the XTEINK X4 series, physical page controls, long battery life and software designed specifically for visual storytelling.
+What would a pocketable digital reader look like if it were designed for comics, manga and graphic novels rather than prose? Inspired by the simplicity of XTEINK, we want to explore a paper-like screen, tactile controls, long battery life and a device we can understand, repair and modify.
 
-## Status
+[Project website (once Pages is enabled)](https://saberkhan372.github.io/Folio-EReader/) · [Open issues](../../issues) · [First conversation](docs/kickoff.md)
 
-Early discovery and design. No hardware has been selected, purchased or validated as part of this project yet. Specifications are targets, not product claims.
+## Three experiments, not a finished specification
 
-## Design principles
+| Experiment | First action |
+|---|---|
+| 01 — Can small comics be enjoyable? | Print manga and Western comic pages at 6–7 inch display sizes; compare full-page and landscape views on real E Ink. [Issue #1](../../issues/1) |
+| 02 — Can low-power hardware do this? | Try a supported development device, measure rendering and refresh, and compare candidate hardware. [Issue #3](../../issues/3) |
+| 03 — What feels good to carry? | Make physical mockups based on actual panel outlines, grip and protection. [Issue #5](../../issues/5) |
 
-- Reading first: quiet, distraction-free, offline-first.
-- Paper-like monochrome E Ink, with color as a possible future direction.
-- Pocketability: a 6–7 inch display, compact protective enclosure.
-- Low power, simple controls, repairability and ownership of local files.
-- Open design and documentation that others can reproduce.
+The initial idea is a 6–7 inch monochrome E Ink device, offline-first, with physical controls and an eventual open-source release. These are starting hypotheses to discuss together, not an implementation contract.
+
+## The two biggest unknowns
+
+- **Reading scale:** full-page Western comic lettering may be less than 5 pt on a pocketable screen. Half-page and panel views are central experiments, not polish.
+- **Display support:** EPDiy lists candidate 6 inch 300 PPI panels as “Should work”; the proposed 6.8 and 7 inch panels are not listed. We need to compare architectures before choosing one.
 
 ## Start here
 
-- [Project brief](PROJECT-BRIEF.md) — goals and provisional requirements.
-- [Decision log](DECISIONS.md) — what is settled and what is open.
-- [Roadmap](ROADMAP.md) — from discovery to a reproducible prototype.
-- [Hardware research](research/hardware.md) and [firmware research](research/firmware.md).
-- [Collaboration guide](CONTRIBUTING.md) — how to work together.
-- [First meeting](docs/kickoff.md) — agenda and questions.
-- [Issues](../../issues) — research tasks and decisions.
+- [Project brief](PROJECT-BRIEF.md) — hypotheses and reading criteria
+- [Roadmap](ROADMAP.md) — experiment-first plan
+- [Decisions](DECISIONS.md) — open questions to settle together
+- [Hardware research](research/hardware.md) · [Firmware research](research/firmware.md)
+- [Reading scale experiment](research/reading-scale.md)
+- [Collaboration](CONTRIBUTING.md) · [Kickoff](docs/kickoff.md)
+- [Prototype logs](prototypes/) · [BOM](hardware/bom.csv)
 
-## Workspace
-
-| Directory | Purpose |
-|---|---|
-| hardware/ | Electronics, bill of materials, measurements and schematics |
-| firmware/ | Embedded reader code |
-| software/ | Desktop conversion and library tools |
-| enclosure/ | CAD and fabrication |
-| design/ | Reading experience, controls and visual design |
-| prototypes/ | Build logs and experimental results |
-| research/ | Candidate components, platforms and technical references |
-
-## Open-source intent
-
-We intend to publish the eventual hardware and software under appropriate open licenses. License choices and third-party compatibility are still to be agreed; this repository is not yet a licensed hardware release.
+**Status:** discovery. No Folio hardware or performance claims have been validated. Development kits and used readers are reasonable learning purchases after agreeing on a small budget; bare panels require documented compatibility. Prices are estimates. Licenses are not yet selected; respect upstream terms before reuse. The site is a friendly overview; this repository and its issues hold the evolving technical record.

@@ -1,7 +1,3 @@
 # Hardware
 
-Record selected display/controller pairing, schematics, pinouts, power design and measured electrical performance. Start with [hardware research](../research/hardware.md).
-
-Use exact part numbers, revisions and datasheet links. No purchases approved yet.
-
-[BOM template](bom.csv)
+Record exact panel/controller pairings, datasheets, schematics, power design and actual measurements. Start with [hardware research](../research/hardware.md) and [BOM](bom.csv). A small supported development-kit purchase is a learning experiment, not a commitment to final architecture.

@@ -1,21 +1,9 @@
 # Working together
 
-This repository is a shared design notebook as well as a future codebase. Questions and alternatives are welcome.
+Folio is a shared experiment. Bring alternatives, change the direction, and make things. Software/UX and electronics/fabrication are complementary interests, not fixed job assignments. Learn from one another.
 
-## Suggested division of work
-- Software/UX lead: reader interface, page rendering, conversion pipeline, library, documentation.
-- Hardware/fabrication lead: display/controller research, power, CAD, mechanical design, fabrication.
-- Joint: form factor, controls, budget, testing, decisions and release.
+Use issues for concrete experiments and questions, pull requests for substantial changes, and dated notes in prototypes/ for actual results. Keep the decision log short: record meaningful joint decisions and why. Editable CAD and schematic sources are more useful than exports alone; consider Git LFS for large files.
 
-These are starting suggestions, not assigned commitments.
+Agree on expenses, credit, prototype ownership and license choices early. This public repository should not contain private correspondence, credentials, or copyrighted comics without permission. Use original, public-domain or authorized test material.
 
-## Workflow
-Use GitHub Issues for one concrete question or task at a time. Post links, measurements, part numbers, photos and trade-offs. Use pull requests for substantive changes; review one another's major technical decisions. Small documentation fixes can be handled directly if agreed.
-
-Keep important decisions in DECISIONS.md. Put prototype notes under prototypes/ with dates, setup and measured results. Keep editable CAD and schematic sources alongside exports. Consider Git LFS for large binary files.
-
-## Before public contributions or release
-Agree on software and hardware licenses and check upstream dependencies. Do not upload copyrighted comics, private correspondence, credentials, personal information or third-party designs without permission. Agree on attribution, spending and ownership of physical prototypes.
-
-## Safety
-Use documented compatible display power supplies and protected batteries. Review charging, current limits, wiring, insulation and enclosure safety with an experienced collaborator before portable testing. Do not improvise lithium battery charging.
+For battery work, use documented power systems and protected cells with appropriate charging; verify current limits, wiring, insulation and mechanical protection before portable tests.

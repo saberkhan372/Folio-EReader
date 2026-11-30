@@ -1,3 +1,3 @@
 # Enclosure and fabrication
 
-Store editable CAD, dimensioned drawings, print settings and exports here. First test cardboard mockups for pocket fit and one-handed use. Design for panel protection, serviceability and safe battery containment. Do not finalize the case until component dimensions are verified.
+Test grip, pocket fit and screen protection with mockups. Build dimensions from the panel outline, optical stack/frontlight, case walls, button space and battery. Try side, bottom and rear controls. Store editable CAD, print settings and dimensioned drawings here.

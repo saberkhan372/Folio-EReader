@@ -1,36 +1,28 @@
-# Roadmap
+# Roadmap — learn by making
 
-No calendar deadlines yet. Set these together after the kickoff. Gate each phase on evidence rather than date alone.
+Start with three parallel experiments. No committed schedule or purchase budget yet.
 
-## 0 — Discovery
-- Compare 6, 6.8 and 7 inch paper mockups and print sample pages at active-screen sizes.
-- Survey existing readers, maker kits, bare panels and compatible controllers.
-- Agree on budget, roles, time commitment and collaboration expectations.
-- Review firmware and licenses.
-- **Exit:** jointly select a plausible hardware path with sourced part numbers and compatibility evidence.
+## Experiment 01 — Reading scale and navigation
+- Print true-size full-page and landscape half-page versions of one manga and one Western comic sample; compare 6, 6.8 and 7 inch.
+- Use a compatible used Kobo/KOReader or an existing device to try real E Ink reading, crop, contrast and page navigation.
+- Explore Folio Lab: image upload, grayscale/dither, real-size printing and prepared reading views. Compare Kindle Comic Converter rather than duplicate it unnecessarily.
+- Record legibility, narrative flow, number of turns and preferred size. Decide minimum viable Western comic navigation during discovery.
 
-## 1 — Bench prototype
-- Test panel/controller with a known-good example and safe bench power.
-- Render prepared grayscale pages; compare contrast, dithering, latency and ghosting.
-- Add physical page buttons; measure power.
-- **Exit:** reproducibly display and navigate a sequence of comic pages.
+## Experiment 02 — Low-power rendering
+- Agree on a small learning budget; investigate LilyGO T5 4.7-inch S3 variants and matching reader firmware. A known-supported kit is useful even at the wrong final size.
+- Display one prepared image, then a sequence with buttons; compare grayscale/full/partial refresh, ghosting, SD read latency and current draw.
+- Survey actual 6–7 inch panel/controller pairings; inspect firmware reuse and licensing. Do not buy unsupported bare panels casually.
+- Compare repurposed reader, kit and custom hardware pathways.
 
-## 2 — Reading software
-- Desktop conversion pipeline and/or native CBZ decoding; choose based on hardware constraints.
-- Library, page order, persistent progress, manga direction and crop/zoom experiments.
-- Test with original/public-domain or otherwise authorized samples.
-- **Exit:** read an entire book offline.
+## Experiment 03 — Pocketability and fabrication
+- Try mockups; refine based on actual panel outline (not just active display), structural walls, button/grip space and light stack.
+- Compare frontlight/no frontlight early, bottom/side/rear controls, rigidity and one-handed use.
+- Record available tools and design a first physical mockup.
 
-## 3 — Handheld prototype
-- Model the enclosure, check pocket fit, screen protection and assembly clearances.
-- Validate battery, charging, sleep and wake behavior before packaging.
-- Iterate button ergonomics and weight; log real reading sessions.
-- **Exit:** a safe, working portable prototype with measured performance.
+## First-month suggested rhythm
+Week 1: kickoff, print tests and mockups, choose learning devices. Week 2: real E Ink reading and image rendering. Week 3: compare navigation, power and controls. Week 4: discuss evidence and select next prototype. This is a proposal, not a deadline.
 
-## 4 — Open release
-- Agree on licenses, attribution, documentation and reproducibility.
-- Publish schematics, CAD source, BOM, firmware and assembly/test instructions as applicable.
-- Document limitations, compatibility, and safety considerations.
-- **Exit:** another maker can reproduce the documented build.
+## After discovery
+Choose a documented hardware path; build a bench reader, implement offline book navigation and persistent progress, then validate battery/charging and enclosure before handheld use. Publish source, BOM, CAD, tests and assembly instructions after agreeing licenses and attribution. A custom PCB is not a prerequisite.
 
-Software experiments can run alongside hardware discovery. Avoid bulk purchases before proving the panel/controller path.
+Each experiment should produce observations, measurements, photos or a small working artifact rather than extra planning documents.

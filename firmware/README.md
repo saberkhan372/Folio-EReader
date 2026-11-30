@@ -1,3 +1,3 @@
 # Firmware
 
-Reserved for embedded reader software. No platform chosen yet. First milestone: render one prepared grayscale image and navigate pages using buttons. See [firmware research](../research/firmware.md).
+First experiment: display a prepared image and navigate a sequence on a supported development kit. Compare refresh, ghosting, SD latency and energy. See [firmware research](../research/firmware.md).

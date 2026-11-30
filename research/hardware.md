@@ -1,26 +1,32 @@
-# Hardware landscape — starting hypotheses
+# Hardware research
 
-No component has been validated for Folio. These are leads from the initial discussion, not a procurement list. Verify manufacturer datasheets, exact revisions, connectors, pinout, waveforms, operating voltages, availability and total cost.
+## Experimental devices
+| Candidate | Why | Planning allowance |
+|---|---|---:|
+| [LilyGO T5 E-Paper S3 Pro / variants](https://wiki.lilygo.cc/products/t5-series/t5-e-paper-s3-pro/) | 4.7 inch 960 × 540, 16 grayscale levels, ESP32-S3, 8 MB PSRAM on documented Pro; [reader port](https://github.com/ShallowGreen123/t5s3-reader). Learn refresh, SD, current draw and buttons | $40–90 |
+| Used Kobo Libra 2 or other supported Kobo | 7 inch monochrome and physical controls on Libra 2; [KOReader](https://koreader.rocks/user_guide/) reading-mode test | $60–130 |
 
-| Path | Candidate | Why investigate | Key uncertainty |
-|---|---|---|---|
-| Existing reader | Kobo Clara BW (6 in), BOOX Go 6/Go 7, Kindle Paperwhite (7 in) | Finished enclosure and battery; reference for ergonomics or software experiments | Hackability, boot chain, software access, cost |
-| Microcontroller firmware reference | XTEINK X4 family | Minimalist physical controls and low-power design | Too small for project; firmware portability |
-| Open driver | [EPDiy](https://github.com/vroland/epdiy) | Open ESP32-based bare-panel driver | Exact 6–7 inch compatibility and sourcing |
-| Integrated kit | [Inkplate](https://docs.soldered.com/inkplate/) | Bench learning and lower integration risk | Resolution, size, physical integration |
-| Controller kit | [Waveshare e-paper](https://www.waveshare.com/e-paper.htm) / IT8951 | Potential alternative to bare-panel driving | Refresh modes, host power, exact kit compatibility |
-| Open hardware | [The Open Book](https://github.com/joeycastillo/The-Open-Book), [Free Ink](https://freeink.org/) | Design and fabrication reference | Current project maturity and availability |
+Check exact variant, firmware compatibility, availability and condition before ordering. Allow ~$30 for print/mockup materials and misc supplies: combined planning range $130–250, not a current quote or spending authorization.
 
-## Bare panel leads (not confirmed compatible)
-- ED060KC1 — nominal 6 inch, 1072 × 1448.
-- ED068KC1 — nominal 6.8 inch, 1236 × 1648.
-- ED070KC4 / ED070KH4 — nominal 7 inch, 1264 × 1680.
-- ED078KC1 — 7.8 inch reference only, outside preferred size range.
+## EPDiy compatibility: important risk
+Reference: [EPDiy supported displays](https://github.com/vroland/epdiy). Snapshot of prior research; recheck against current revision.
+| Panel | Size / resolution | EPDiy status |
+|---|---|---|
+| ED047TC1 | 4.7 in, 960 × 540 | Tested on LilyGO |
+| ED060XC3 / ED060XD4 | 6 in, 212 PPI | Tested |
+| ED060KC1 / ED060KD1 | 6 in, ~300 PPI | “Should work”, not tested |
+| ED068KC1 | 6.8 in, 1236 × 1648 | Not listed |
+| ED070KC4 / ED070KH4 | 7 in, 1264 × 1680 | Not listed |
+| ED078KC1 | 7.8 in, 1404 × 1872 | Tested on V7; outside initial size range |
 
-Verify each part against a datasheet and controller compatibility table; model names/specifications are preliminary leads. A matching connector does not establish electrical compatibility.
+Not listed does not mean incompatible, but may require adapting drivers, waveforms and panel timing. Compare tested lower-PPI options, other controllers and repurposing instead of assuming a 7 inch EPDiy build.
 
-## Comparison rubric
-Record source URL and date, panel active and outer dimensions, resolution, waveform support, grayscale refresh time, ghosting, frontlight/touch, controller RAM and power, firmware access, price including shipping, risk and sourcing. Prefer documented pairings over cheapest listings.
+## Other paths
+- [Inkplate](https://docs.soldered.com/inkplate/), [Waveshare e-paper](https://www.waveshare.com/e-paper.htm): supported development kits; compare resolution, refresh, power and physical size.
+- [The Open Book](https://github.com/joeycastillo/The-Open-Book), [Free Ink](https://freeink.org/): open design references.
+- Kobo Clara BW, Libra 2, BOOX Go series, Kindle Paperwhite: reference devices; check hackability before selecting a repurposing path.
 
-## Pocket mockups
-6 inch: 108 × 150 mm; 6.8 inch: 125 × 165 mm; 7 inch: 129 × 165 mm. These are paper-test dimensions, not final CAD.
+## Compare panel + controller + enclosure together
+Record exact panel revisions, active AND outline dimensions, connector/pinout, voltage, waveform support, refresh/ghosting, controller RAM, sleep/active energy, supplier and price. Frontlight is part of the optical/mechanical stack; source it with the panel if needed. Include protective backing, walls, grip/button clearance and safe battery charging. A nominal 15 mm grip is a mockup hypothesis, not a universal minimum.
+
+Before adopting EPDiy hardware or firmware, review [upstream license information](https://github.com/vroland/epdiy) (LGPL-3.0 firmware, CC BY-SA 4.0 hardware, MIT utilities in prior review).

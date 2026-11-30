@@ -1,20 +1,18 @@
-# Firmware and reading experience research
+# Firmware and reading experience
 
-## Projects to inspect
-- [CrossPoint Reader](https://github.com/crosspoint-reader/crosspoint-reader): lightweight reader firmware, navigation, sleep and portability.
-- [EPDiy](https://github.com/vroland/epdiy): panel driving and grayscale.
-- [Free Ink](https://freeink.org/): open hardware and firmware ecosystem.
-- [KOReader](https://github.com/koreader/koreader): reading experience, cropping and comic support; not assumed suitable for a microcontroller.
-- [The Open Book](https://github.com/joeycastillo/The-Open-Book): open hardware reference.
+## First experiment: reading modes
+Full page, landscape overlapping half-page and panel views need comparison during discovery. See [reading scale](reading-scale.md). Pre-rendering these views on a desktop allows simple sequential page turns without dynamic zoom or a fast partial refresh requirement. Later interactive zoom requires suitable high-resolution source assets, memory and display responsiveness.
 
-Check current support, RAM requirements, drivers and licenses before choosing a fork or library.
+## Existing work to examine
+- [CrossPoint Reader](https://github.com/crosspoint-reader/crosspoint-reader) and [T5S3 Reader](https://github.com/ShallowGreen123/t5s3-reader): lightweight navigation, sleep, board port.
+- [EPDiy](https://github.com/vroland/epdiy): waveform/driver and grayscale.
+- [Free Ink](https://freeink.org/), [The Open Book](https://github.com/joeycastillo/The-Open-Book): portability and open hardware.
+- [KOReader](https://github.com/koreader/koreader): real reader UX and navigation; not assumed microcontroller-compatible.
+- [Kindle Comic Converter](https://github.com/ciromattia/kcc): baseline conversion workflow. Evaluate before recreating features.
 
-## Proposed architecture
-A desktop tool prepares images (resize, crop, luminance conversion, gamma, dithering, optional compression). The reader loads a prepared page from removable storage, displays it, records progress and sleeps until input. Native CBZ decoding is a subsequent goal if practical. Keep display drivers isolated from book/navigation logic.
+Review exact revision licenses before reuse, including LGPL-3.0 firmware, CC BY-SA 4.0 hardware and MIT utilities for EPDiy as reported by upstream. Independently authored code need not automatically adopt an unrelated upstream license.
 
-A 1264 × 1680 frame at 4 bits per pixel needs 1,061,760 bytes (~1.01 MiB) before overhead. Multiple buffers, archive decoding and temporary memory need additional RAM. Measure on the selected board.
+## Folio Lab — proposed software experiment
+Local browser/desktop tool to load authorized page images or CBZ, compare sizes, grayscale/gamma/contrast/dithering, prepare half-page/panel sequences and export true-size print tests and device-ready images. Start with images and measurable scale; compare existing converters. No need for new archive format initially.
 
-## Experiments
-Compare grayscale conversion, contrast enhancement and dithering with the same authorized test pages. Evaluate small text, screentones, color-dependent detail and ghosting. Measure refresh latency and energy per turn; record current draw at sleep and with frontlight if fitted.
-
-Initial controls: previous/next and menu. Explore reading direction, landscape half-page, crop, zoom and panel navigation after basic reliability. Avoid feature creep until a complete book can be read.
+A 1264 × 1680 4-bit framebuffer takes 1,061,760 bytes (~1.01 MiB), excluding stride, extra buffers, decode and temporary storage. Measure RAM, SD read time, refresh/ghosting and energy per turn on chosen hardware. Record actual supported modes, not only driver API promises. Native CBZ and on-device zoom are later experiments.
