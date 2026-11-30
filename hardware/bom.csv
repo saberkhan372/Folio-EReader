@@ -1,0 +1,7 @@
+item,manufacturer,part_number,revision,quantity,supplier_url,unit_price,currency,shipping,compatibility_evidence,status,notes
+Display,,,,1,,,,,,candidate,
+Controller,,,,1,,,,,,candidate,
+Protected battery,,,,1,,,,,,candidate,
+Buttons,,,,,,,,,,candidate,
+Storage,,,,1,,,,,,candidate,
+Enclosure,,,,1,,,,,,candidate,
