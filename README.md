@@ -4,7 +4,7 @@
 
 What would a pocketable digital reader look like if it were designed for comics, manga and graphic novels rather than prose? Inspired by the simplicity of XTEINK, we want to explore a paper-like screen, tactile controls, long battery life and a device we can understand, repair and modify.
 
-[Project website (once Pages is enabled)](https://saberkhan372.github.io/Folio-EReader/) · [Open issues](../../issues) · [First conversation](docs/kickoff.md)
+[Project website](https://saberkhan372.github.io/Folio-EReader/) · [Open issues](../../issues) · [First conversation](docs/kickoff.md)
 
 ## Three experiments, not a finished specification
 
@@ -31,4 +31,4 @@ The initial idea is a 6–7 inch monochrome E Ink device, offline-first, with ph
 - [Collaboration](CONTRIBUTING.md) · [Kickoff](docs/kickoff.md)
 - [Prototype logs](prototypes/) · [BOM](hardware/bom.csv)
 
-**Status:** discovery. No Folio hardware or performance claims have been validated. Development kits and used readers are reasonable learning purchases after agreeing on a small budget; bare panels require documented compatibility. Prices are estimates. Licenses are not yet selected; respect upstream terms before reuse. The site is a friendly overview; this repository and its issues hold the evolving technical record.
+**Status:** early discovery. Nothing here has been built or measured yet; this repository and its issues are the working record, and the website is an overview.
